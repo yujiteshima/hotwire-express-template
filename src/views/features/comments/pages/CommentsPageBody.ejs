@@ -1,0 +1,22 @@
+<div id="flash">
+  <%- include("../../../shared/components/Flash", { message: flash }) %>
+</div>
+
+<!-- ✅ modal outlet (always present) -->
+<div id="modal"></div>
+
+<h1>Comments</h1>
+
+<div id="comment_count">
+  <%- include("../components/CommentCount", { count }) %>
+</div>
+
+<ul id="comments" class="list">
+  <% comments.forEach(function(c) { %>
+    <%- include("../components/CommentItem", { comment: c }) %>
+  <% }); %>
+</ul>
+
+<div id="comment_form">
+  <%- include("../components/CommentForm") %>
+</div>

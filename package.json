@@ -1,0 +1,20 @@
+{
+  "name": "hotwire-express-template",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch --watch-path=src --watch-path=public src/app.js",
+    "build": "node scripts/build.js",
+    "start": "node src/app.js"
+  },
+  "dependencies": {
+    "@hotwired/stimulus": "^3.2.2",
+    "@hotwired/turbo": "^8.0.12",
+    "ejs": "^3.1.10",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}

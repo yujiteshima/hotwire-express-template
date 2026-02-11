@@ -1,0 +1,17 @@
+<turbo-stream action="replace" target="comment_<%= comment.id %>">
+  <template>
+    <%- include("../components/CommentItem", { comment }) %>
+  </template>
+</turbo-stream>
+
+<turbo-stream action="replace" target="modal">
+  <template><div id="modal"></div></template>
+</turbo-stream>
+
+<turbo-stream action="replace" target="flash">
+  <template>
+    <div id="flash">
+      <%- include("../../../shared/components/Flash", { message: flash }) %>
+    </div>
+  </template>
+</turbo-stream>

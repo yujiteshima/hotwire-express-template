@@ -1,0 +1,8 @@
+<li id="comment_<%= comment.id %>" class="item">
+  <div class="item-body"><%= comment.body %></div>
+
+  <div class="item-actions">
+    <!-- Open modal via Turbo Stream -->
+    <a class="btn" data-turbo-stream href="/comments/<%= comment.id %>/edit">編集</a>
+  </div>
+</li>

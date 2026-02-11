@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Hotwire + Express Template</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <% if (typeof bodyPartial !== 'undefined') { %>
+        <%- include(bodyPartial) %>
+      <% } else { %>
+        <%- body %>
+      <% } %>
+    </div>
+
+    <script type="module" src="/assets/bundle.js"></script>
+  </body>
+</html>

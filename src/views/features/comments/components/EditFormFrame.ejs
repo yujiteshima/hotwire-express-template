@@ -1,0 +1,11 @@
+<turbo-frame id="modal_content">
+  <form action="/comments/<%= comment.id %>" method="post" class="form">
+    <label class="label" for="edit_body">編集</label>
+    <input id="edit_body" name="body" class="input" value="<%= comment.body %>" />
+    <div class="row">
+      <button class="btn btn-primary" type="submit">保存</button>
+      <!-- Client-side close -->
+      <button class="btn" type="button" data-action="modal#close">キャンセル</button>
+    </div>
+  </form>
+</turbo-frame>

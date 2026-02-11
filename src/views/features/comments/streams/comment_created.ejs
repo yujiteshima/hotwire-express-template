@@ -1,0 +1,27 @@
+<turbo-stream action="append" target="comments">
+  <template>
+    <%- include("../components/CommentItem", { comment }) %>
+  </template>
+</turbo-stream>
+
+<turbo-stream action="replace" target="comment_count">
+  <template>
+    <%- include("../components/CommentCount", { count }) %>
+  </template>
+</turbo-stream>
+
+<turbo-stream action="replace" target="comment_form">
+  <template>
+    <div id="comment_form">
+      <%- include("../components/CommentForm") %>
+    </div>
+  </template>
+</turbo-stream>
+
+<turbo-stream action="replace" target="flash">
+  <template>
+    <div id="flash">
+      <%- include("../../../shared/components/Flash", { message: flash }) %>
+    </div>
+  </template>
+</turbo-stream>

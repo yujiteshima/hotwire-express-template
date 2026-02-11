@@ -1,0 +1,16 @@
+<div id="modal"
+     data-controller="modal"
+     data-action="keydown@window->modal#onKeydown">
+  <div class="modal-backdrop" data-action="click->modal#close"></div>
+
+  <div class="modal-panel" role="dialog" aria-modal="true" aria-label="<%= title %>">
+    <div class="modal-header">
+      <div class="modal-title"><%= title %></div>
+      <button class="modal-close" type="button" data-action="modal#close" aria-label="Close">×</button>
+    </div>
+
+    <turbo-frame id="modal_content" src="<%= src %>">
+      <div class="muted">Loading...</div>
+    </turbo-frame>
+  </div>
+</div>
